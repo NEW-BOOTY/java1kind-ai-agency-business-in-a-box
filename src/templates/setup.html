@@ -1,0 +1,15 @@
+<!DOCTYPE html><!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+<html lang="en"><head><meta charset="UTF-8"><title>Setup — AI Agency BiaB</title>
+<style>*{box-sizing:border-box;margin:0;padding:0}body{background:#0f1117;color:#e2e8f0;font-family:system-ui,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh}.box{background:#161b2e;border:1px solid #252d47;border-radius:12px;padding:2rem;width:100%;max-width:420px}.h1{font-size:1.2rem;font-weight:800;margin-bottom:1.5rem;color:#60a5fa}.field{margin-bottom:1rem}.field label{display:block;font-size:.75rem;color:#94a3b8;margin-bottom:.3rem}.field input{width:100%;background:#0f1117;border:1px solid #252d47;border-radius:6px;padding:.5rem .7rem;color:#e2e8f0;font-size:.9rem}.btn{width:100%;padding:.6rem;background:#60a5fa;color:#fff;border:none;border-radius:7px;font-size:.9rem;font-weight:700;cursor:pointer;margin-top:.5rem}.flash{padding:.5rem .75rem;border-radius:6px;margin-bottom:.75rem;font-size:.8rem;background:#450a0a;border:1px solid #ef4444;color:#fca5a5}</style></head>
+<body><div class="box">
+{% with m=get_flashed_messages(with_categories=true) %}{% if m %}{% for c,msg in m %}<div class="flash">{{msg}}</div>{% endfor %}{% endif %}{% endwith %}
+<div class="h1">🤖 AI Agency Business-in-a-Box</div>
+<p style="color:#64748b;font-size:.8rem;margin-bottom:1.25rem">Create your admin account to get started.</p>
+<form method="POST">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <div class="field"><label>Full Name</label><input name="name" required autofocus></div>
+  <div class="field"><label>Email</label><input name="email" type="email" required></div>
+  <div class="field"><label>Password (min 8 chars)</label><input name="password" type="password" required minlength="8"></div>
+  <button class="btn" type="submit">Create Account & Launch</button>
+</form></div></body></html>
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->

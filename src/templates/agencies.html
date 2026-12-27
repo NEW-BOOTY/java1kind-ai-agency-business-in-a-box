@@ -1,0 +1,33 @@
+{% extends "base.html" %}<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{% block title %}My Agency{% endblock %}
+{% block content %}
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.25rem">
+  <div class="page-title">🏢 My Agency</div>
+  <button class="btn btn-primary" onclick="document.getElementById('add-modal').classList.add('open')">+ Setup Agency</button>
+</div>
+{% if agencies %}
+{% for a in agencies %}
+<div class="card" style="margin-bottom:1rem">
+  <div style="font-size:1.1rem;font-weight:800;color:var(--text);margin-bottom:.25rem">{{a.name}}</div>
+  <div style="color:var(--text3);font-size:.8rem;margin-bottom:.75rem">{{a.tagline}}</div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;font-size:.8rem">
+    <div><span style="color:var(--text3)">Owner:</span> {{a.owner_name}}</div>
+    <div><span style="color:var(--text3)">Email:</span> {{a.email}}</div>
+    <div><span style="color:var(--text3)">Phone:</span> {{a.phone or "—"}}</div>
+  </div>
+</div>
+{% endfor %}
+{% else %}<div class="card"><p style="color:var(--text3)">No agency configured yet. Set up your agency profile to start onboarding clients.</p></div>{% endif %}
+<div class="modal-bg" id="add-modal" onclick="if(event.target===this)this.classList.remove('open')">
+<div class="modal"><div style="display:flex;justify-content:space-between;margin-bottom:1rem"><h3>Setup Agency Profile</h3><button onclick="document.getElementById('add-modal').classList.remove('open')" style="background:none;border:none;color:var(--text3);font-size:1.2rem;cursor:pointer">×</button></div>
+<form method="POST"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<div class="field"><label>Agency Name *</label><input name="name" required></div>
+<div class="field"><label>Owner Name *</label><input name="owner_name" required></div>
+<div class="field"><label>Email *</label><input name="email" type="email" required></div>
+<div class="field"><label>Phone</label><input name="phone"></div>
+<div class="field"><label>Website</label><input name="website" type="url" placeholder="https://"></div>
+<div class="field"><label>Tagline</label><input name="tagline" placeholder="Your agency value proposition"></div>
+<button type="submit" class="btn btn-primary" style="width:100%">Create Agency Profile</button>
+</form></div></div>
+{% endblock %}
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->

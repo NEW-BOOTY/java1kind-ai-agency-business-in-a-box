@@ -1,0 +1,146 @@
+{
+  "remote": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX",
+  "files": [
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/CHANGELOG.md",
+      "listed_size": 501,
+      "written_size": 501
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/INSTALL.md",
+      "listed_size": 540,
+      "written_size": 540
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/LICENSE.md",
+      "listed_size": 396,
+      "written_size": 396
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/QUICKSTART.md",
+      "listed_size": 599,
+      "written_size": 599
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/README.md",
+      "listed_size": 1394,
+      "written_size": 1394
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/SECURITY.md",
+      "listed_size": 588,
+      "written_size": 588
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/START-HERE.md",
+      "listed_size": 733,
+      "written_size": 733
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/SUPPORT.md",
+      "listed_size": 655,
+      "written_size": 655
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/VERSION",
+      "listed_size": 6,
+      "written_size": 6
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/install.sh",
+      "listed_size": 648,
+      "written_size": 648
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/migrations/001_initial.sql",
+      "listed_size": 223,
+      "written_size": 223
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/requirements.txt",
+      "listed_size": 186,
+      "written_size": 186
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/src/app.py",
+      "listed_size": 14294,
+      "written_size": 14294
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/src/core/agency_engine.py",
+      "listed_size": 24671,
+      "written_size": 24671
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/src/templates/agencies.html",
+      "listed_size": 2454,
+      "written_size": 2454
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/src/templates/base.html",
+      "listed_size": 5454,
+      "written_size": 5454
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/src/templates/client_detail.html",
+      "listed_size": 4023,
+      "written_size": 4023
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/src/templates/clients.html",
+      "listed_size": 2289,
+      "written_size": 2289
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/src/templates/dashboard.html",
+      "listed_size": 2056,
+      "written_size": 2056
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/src/templates/list.html",
+      "listed_size": 2784,
+      "written_size": 2784
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/src/templates/login.html",
+      "listed_size": 1648,
+      "written_size": 1648
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/src/templates/services.html",
+      "listed_size": 2424,
+      "written_size": 2424
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/src/templates/setup.html",
+      "listed_size": 1977,
+      "written_size": 1977
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/start.sh",
+      "listed_size": 786,
+      "written_size": 786
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/status.sh",
+      "listed_size": 424,
+      "written_size": 424
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/stop.sh",
+      "listed_size": 378,
+      "written_size": 378
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/tests/test_agency_engine.py",
+      "listed_size": 10713,
+      "written_size": 10713
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/01-AI-AGENCY-BUSINESS-IN-A-BOX/uninstall.sh",
+      "listed_size": 397,
+      "written_size": 397
+    }
+  ],
+  "skipped": []
+}

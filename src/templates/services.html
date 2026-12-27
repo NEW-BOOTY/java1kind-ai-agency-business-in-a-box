@@ -1,0 +1,27 @@
+{% extends "base.html" %}<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{% block title %}Services{% endblock %}
+{% block content %}
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.25rem">
+  <div class="page-title">⚙ Service Catalog</div>
+  <button class="btn btn-primary" onclick="document.getElementById('add-modal').classList.add('open')">+ Add Service</button>
+</div>
+{% if services %}
+<table><thead><tr><th>Name</th><th>Type</th><th>Base Price</th><th>Unit</th><th>Status</th></tr></thead><tbody>
+{% for s in services %}<tr>
+  <td style="font-weight:600;color:var(--text)">{{s.name}}</td><td>{{s.service_type}}</td>
+  <td>${{s.base_price}}</td><td>{{s.unit}}</td>
+  <td><span class="badge badge-{{'active' if s.is_active else 'draft'}}">{{'Active' if s.is_active else 'Inactive'}}</span></td>
+</tr>{% endfor %}</tbody></table>
+{% else %}<div class="card"><p style="color:var(--text3)">No services yet. Add services to include them in proposals.</p></div>{% endif %}
+<div class="modal-bg" id="add-modal" onclick="if(event.target===this)this.classList.remove('open')">
+<div class="modal"><div style="display:flex;justify-content:space-between;margin-bottom:1rem"><h3>Add Service</h3><button onclick="document.getElementById('add-modal').classList.remove('open')" style="background:none;border:none;color:var(--text3);font-size:1.2rem;cursor:pointer">×</button></div>
+<form method="POST"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<div class="field"><label>Service Name *</label><input name="name" required></div>
+<div class="field"><label>Type</label><select name="service_type"><option value="consulting">Consulting</option><option value="automation">Automation</option><option value="development">Development</option><option value="design">Design</option><option value="marketing">Marketing</option><option value="retainer">Retainer</option></select></div>
+<div class="field"><label>Description</label><textarea name="description"></textarea></div>
+<div class="field"><label>Base Price ($)</label><input name="base_price" type="number" step="0.01" value="500.00" required></div>
+<div class="field"><label>Unit</label><input name="unit" value="project"></div>
+<button type="submit" class="btn btn-primary" style="width:100%">Add Service</button>
+</form></div></div>
+{% endblock %}
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->

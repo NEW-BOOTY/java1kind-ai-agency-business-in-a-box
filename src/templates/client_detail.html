@@ -1,0 +1,49 @@
+{% extends "base.html" %}<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{% block title %}{{ client.name }}{% endblock %}
+{% block content %}
+<a href="{{ url_for('main.clients') }}" style="color:var(--text3);font-size:.8rem;text-decoration:none">← Back to Clients</a>
+<div class="page-title" style="margin-top:.75rem">👤 {{client.name}}</div>
+<div class="card" style="margin-bottom:1rem">
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;font-size:.82rem">
+    <div><span style="color:var(--text3)">Contact:</span> {{client.contact_name or "—"}}</div>
+    <div><span style="color:var(--text3)">Email:</span> {{client.email or "—"}}</div>
+    <div><span style="color:var(--text3)">Phone:</span> {{client.phone or "—"}}</div>
+    <div><span style="color:var(--text3)">Company:</span> {{client.company or "—"}}</div>
+    <div><span style="color:var(--text3)">Industry:</span> {{client.industry or "—"}}</div>
+    <div><span style="color:var(--text3)">Status:</span> <span class="badge badge-active">{{client.status}}</span></div>
+  </div>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.75rem">
+  <h2 style="font-size:.9rem;font-weight:700;color:var(--text2)">Proposals</h2>
+  <button class="btn btn-primary" onclick="document.getElementById('prop-modal').classList.add('open')">+ Create Proposal</button>
+</div>
+{% if proposals %}
+<table><thead><tr><th>Title</th><th>Total</th><th>Status</th><th>Created</th><th></th></tr></thead><tbody>
+{% for p in proposals %}<tr>
+  <td style="font-weight:600;color:var(--text)">{{p.title}}</td><td>${{p.total}}</td>
+  <td><span class="badge badge-{{p.status}}">{{p.status}}</span></td>
+  <td style="color:var(--text3)">{{p.created_at.strftime('%Y-%m-%d')}}</td>
+  <td>{% if p.status == 'draft' %}
+    <form method="POST" action="{{ url_for('main.create_invoice', pid=p.id) }}" style="display:inline">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <button type="submit" class="btn btn-success" style="font-size:.72rem;padding:.2rem .6rem">→ Invoice</button>
+    </form>{% endif %}
+  </td>
+</tr>{% endfor %}</tbody></table>
+{% else %}<div class="card"><p style="color:var(--text3);font-size:.82rem">No proposals yet.</p></div>{% endif %}
+
+<div class="modal-bg" id="prop-modal" onclick="if(event.target===this)this.classList.remove('open')">
+<div class="modal" style="max-width:560px"><div style="display:flex;justify-content:space-between;margin-bottom:1rem"><h3>Create Proposal for {{client.name}}</h3><button onclick="document.getElementById('prop-modal').classList.remove('open')" style="background:none;border:none;color:var(--text3);font-size:1.2rem;cursor:pointer">×</button></div>
+<form method="POST" action="{{ url_for('main.create_proposal', cid=client.id) }}">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<div class="field"><label>Proposal Title *</label><input name="title" required placeholder="e.g. Website Automation Project"></div>
+<div class="field"><label>Notes</label><textarea name="notes" placeholder="Project scope, timeline, special requirements..."></textarea></div>
+{% if services %}<div class="field"><label>Select Services & Quantities</label>
+<table style="margin-top:.5rem"><thead><tr><th>Service</th><th>Price/Unit</th><th>Qty</th></tr></thead><tbody>
+{% for s in services %}<tr><td>{{s.name}} ({{s.service_type}})</td><td>${{s.base_price}}/{{s.unit}}</td>
+<td><input type="number" name="qty_{{s.id}}" value="0" min="0" style="width:70px;background:var(--bg);border:1px solid var(--border);border-radius:4px;padding:.3rem;color:var(--text)"></td></tr>{% endfor %}
+</tbody></table>{% else %}<p style="color:var(--warn);font-size:.78rem">⚠ Add services first to include them in proposals.</p>{% endif %}
+<button type="submit" class="btn btn-primary" style="width:100%;margin-top:1rem">Create Proposal</button>
+</form></div></div>
+{% endblock %}
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->

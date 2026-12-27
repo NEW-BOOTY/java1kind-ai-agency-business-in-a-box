@@ -1,0 +1,29 @@
+{% extends "base.html" %}<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{% block title %}Clients{% endblock %}
+{% block content %}
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.25rem">
+  <div class="page-title">👤 Clients</div>
+  <button class="btn btn-primary" onclick="document.getElementById('add-modal').classList.add('open')">+ Add Client</button>
+</div>
+{% if clients %}
+<table><thead><tr><th>Name</th><th>Company</th><th>Email</th><th>Industry</th><th>Status</th><th></th></tr></thead><tbody>
+{% for c in clients %}<tr>
+  <td style="font-weight:600"><a href="{{ url_for('main.client_detail', cid=c.id) }}" style="color:var(--accent)">{{c.name}}</a></td>
+  <td>{{c.company}}</td><td>{{c.email}}</td><td>{{c.industry}}</td>
+  <td><span class="badge badge-active">{{c.status}}</span></td>
+  <td><a href="{{ url_for('main.client_detail', cid=c.id) }}" class="btn btn-secondary" style="font-size:.72rem;padding:.2rem .6rem">View →</a></td>
+</tr>{% endfor %}</tbody></table>
+{% else %}<div class="card"><p style="color:var(--text3)">No clients yet.</p></div>{% endif %}
+<div class="modal-bg" id="add-modal" onclick="if(event.target===this)this.classList.remove('open')">
+<div class="modal"><div style="display:flex;justify-content:space-between;margin-bottom:1rem"><h3>Add Client</h3><button onclick="document.getElementById('add-modal').classList.remove('open')" style="background:none;border:none;color:var(--text3);font-size:1.2rem;cursor:pointer">×</button></div>
+<form method="POST"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<div class="field"><label>Business Name *</label><input name="name" required></div>
+<div class="field"><label>Contact Name</label><input name="contact_name"></div>
+<div class="field"><label>Email</label><input name="email" type="email"></div>
+<div class="field"><label>Phone</label><input name="phone"></div>
+<div class="field"><label>Company</label><input name="company"></div>
+<div class="field"><label>Industry</label><input name="industry" placeholder="e.g. Restaurant, Consulting"></div>
+<button type="submit" class="btn btn-primary" style="width:100%">Add Client</button>
+</form></div></div>
+{% endblock %}
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
